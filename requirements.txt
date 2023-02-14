@@ -1,0 +1,8 @@
+diffusers==0.21.4
+transformers==4.34.0
+torch>=2.0.0
+accelerate==0.23.0
+safetensors==0.4.0
+pillow==10.0.1
+matplotlib==3.7.3
+jupyterlab==4.0.7
